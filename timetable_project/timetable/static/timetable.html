@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slot Time Table - SATHISWARAN M</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: linear-gradient(135deg, #eef2ff 0%, #f8fafc 100%);
+            margin: 0;
+            padding: 24px 16px;
+            color: #1e293b;
+        }
+        .container {
+            max-width: 1080px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 24px 28px;
+            box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);
+        }
+        .logo-wrap {
+            text-align: center;
+            margin-bottom: 14px;
+        }
+        .logo-wrap img {
+            max-width: 100%;
+            height: auto;
+            max-height: 110px;
+        }
+        h2 {
+            text-align: center;
+            color: #1e3a8a;
+            margin: 8px 0 4px;
+            letter-spacing: 0.5px;
+        }
+        .student-info {
+            text-align: center;
+            color: #475569;
+            font-size: 15px;
+            margin-bottom: 18px;
+            font-weight: 600;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 24px;
+            font-size: 14px;
+        }
+        th, td {
+            border: 1.5px solid #cbd5e1;
+            padding: 10px 8px;
+            text-align: center;
+        }
+        th {
+            background-color: #1e3a8a;
+            color: #ffffff;
+            font-weight: 600;
+        }
+        td.day {
+            background-color: #dbeafe;
+            color: #1e3a8a;
+            font-weight: 700;
+        }
+        td.lunch {
+            background-color: #fef3c7;
+            color: #92400e;
+            font-weight: 700;
+            letter-spacing: 2px;
+            writing-mode: vertical-rl;
+            text-orientation: upright;
+        }
+        td.free {
+            background-color: #f1f5f9;
+            color: #64748b;
+            font-style: italic;
+        }
+        td.fwad {
+            background-color: #dcfce7;
+            color: #166534;
+            font-weight: 600;
+        }
+        td.python {
+            background-color: #e0f2fe;
+            color: #075985;
+            font-weight: 600;
+        }
+        td.dld {
+            background-color: #fae8ff;
+            color: #86198f;
+            font-weight: 600;
+        }
+        td.maths {
+            background-color: #ffedd5;
+            color: #9a3412;
+            font-weight: 600;
+        }
+        td.soft {
+            background-color: #fce7f3;
+            color: #9d174d;
+            font-weight: 600;
+        }
+        h3 {
+            color: #1e3a8a;
+            margin: 12px 0 10px;
+            border-left: 4px solid #1e3a8a;
+            padding-left: 10px;
+        }
+        .subject-table td:nth-child(3) {
+            text-align: left;
+            padding-left: 14px;
+        }
+        .footer {
+            text-align: center;
+            font-size: 13px;
+            color: #64748b;
+            margin-top: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo-wrap">
+            <img src="/static/logo.png" alt="Saveetha Engineering College Logo">
+        </div>
+        <h2>SLOT TIME TABLE</h2>
+        <div class="student-info">Name: SATHISWARAN M &nbsp;|&nbsp; Register No.: 26008745 &nbsp;|&nbsp; Semester: I</div>
+
+        <table>
+            <tr>
+                <th>Day / Time</th>
+                <th>8:00 - 10:00</th>
+                <th>10:00 - 12:00</th>
+                <th>12:00 - 1:00</th>
+                <th>1:00 - 3:00</th>
+                <th>3:00 - 5:00</th>
+            </tr>
+            <tr>
+                <td class="day">Monday</td>
+                <td class="fwad">FWAD</td>
+                <td class="python">PYTHON</td>
+                <td class="lunch" rowspan="6">LUNCH</td>
+                <td class="dld">DLD</td>
+                <td class="free">FREE SLOT</td>
+            </tr>
+            <tr>
+                <td class="day">Tuesday</td>
+                <td class="maths">MATHS</td>
+                <td class="fwad">FWAD</td>
+                <td class="python">PYTHON</td>
+                <td class="soft">SOFT SKILLS</td>
+            </tr>
+            <tr>
+                <td class="day">Wednesday</td>
+                <td class="dld">DLD</td>
+                <td class="maths">MATHS</td>
+                <td class="free">MENTOR MEET</td>
+                <td class="fwad">FWAD</td>
+            </tr>
+            <tr>
+                <td class="day">Thursday</td>
+                <td class="python">PYTHON</td>
+                <td class="dld">DLD</td>
+                <td class="fwad">FWAD</td>
+                <td class="maths">MATHS</td>
+            </tr>
+            <tr>
+                <td class="day">Friday</td>
+                <td class="soft">SOFT SKILLS</td>
+                <td class="python">PYTHON</td>
+                <td class="maths">MATHS</td>
+                <td class="dld">DLD</td>
+            </tr>
+            <tr>
+                <td class="day">Saturday</td>
+                <td class="fwad">FWAD LAB</td>
+                <td class="free">FREE SLOT</td>
+                <td class="python">PYTHON LAB</td>
+                <td class="free">FREE SLOT</td>
+            </tr>
+        </table>
+
+        <h3>Course Details</h3>
+        <table class="subject-table">
+            <tr>
+                <th>S.No.</th>
+                <th>Course Code</th>
+                <th>Course Name</th>
+                <th>Short Form</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>19AI414</td>
+                <td>Fundamentals of Web Application Development</td>
+                <td>FWAD</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>19AI301</td>
+                <td>Python Programming</td>
+                <td>PYTHON</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>19EE404</td>
+                <td>Digital Logic and Design</td>
+                <td>DLD</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>19MA201</td>
+                <td>Calculus and Matrix Algebra</td>
+                <td>MATHS</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>19EY701</td>
+                <td>Soft Skills</td>
+                <td>SOFT SKILLS</td>
+            </tr>
+        </table>
+
+        <div class="footer">&copy; 2026 SATHISWARAN M | Saveetha Engineering College</div>
+    </div>
+</body>
+</html>
