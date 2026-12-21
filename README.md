@@ -57,6 +57,7 @@ urlpatterns = [
 ```
 
 OUTPUT
+<img width="1908" height="969" alt="image" src="https://github.com/user-attachments/assets/7fdd29f1-bd19-4d2b-a5c5-68b92e60efd0" />
 
 Run the development server from `timetable_project/`:
 ```powershell
