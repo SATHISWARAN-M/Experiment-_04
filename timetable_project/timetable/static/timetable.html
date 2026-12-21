@@ -3,228 +3,205 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Slot Time Table - SATHISWARAN M</title>
+    <title>Slot Time Table - DEEPIKA S</title>
     <style>
         * {
             box-sizing: border-box;
         }
         body {
-            font-family: "Segoe UI", Arial, sans-serif;
-            background: linear-gradient(135deg, #eef2ff 0%, #f8fafc 100%);
+            font-family: Arial, "Segoe UI", sans-serif;
+            background: #ffffff;
             margin: 0;
-            padding: 24px 16px;
-            color: #1e293b;
+            padding: 16px 12px;
+            color: #000000;
         }
         .container {
-            max-width: 1080px;
+            max-width: 1000px;
             margin: 0 auto;
-            background: #ffffff;
-            border-radius: 12px;
-            padding: 24px 28px;
-            box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);
         }
         .logo-wrap {
             text-align: center;
-            margin-bottom: 14px;
+            margin-bottom: 4px;
         }
         .logo-wrap img {
-            max-width: 100%;
+            display: block;
+            width: 100%;
             height: auto;
-            max-height: 110px;
         }
-        h2 {
+        h1 {
             text-align: center;
-            color: #1e3a8a;
-            margin: 8px 0 4px;
-            letter-spacing: 0.5px;
+            color: #000000;
+            font-size: 16px;
+            font-weight: 700;
+            margin: 10px 0 8px;
+            letter-spacing: 0.3px;
         }
-        .student-info {
-            text-align: center;
-            color: #475569;
-            font-size: 15px;
-            margin-bottom: 18px;
-            font-weight: 600;
-        }
-        table {
+
+        /* ---------- Main slot timetable ---------- */
+        table.timetable {
             width: 100%;
             border-collapse: collapse;
-            margin-bottom: 24px;
-            font-size: 14px;
+            border: 3px solid #111111;
+            margin-bottom: 26px;
         }
-        th, td {
-            border: 1.5px solid #cbd5e1;
-            padding: 10px 8px;
+        table.timetable th,
+        table.timetable td {
+            border: 1px solid #111111;
+            padding: 8px 6px;
+            text-align: center;
+            vertical-align: middle;
+            font-size: 13.5px;
+            height: 46px;
+            color: #000000;
+        }
+        table.timetable th {
+            background-color: #ffff00;
+            font-weight: 700;
+        }
+        table.timetable td.time {
+            background-color: #ffff00;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+        table.timetable td.subject {
+            background-color: #4de1f0;
+        }
+        table.timetable td.lunch {
+            background-color: #ffffff;
+            font-weight: 700;
+            letter-spacing: 3px;
+        }
+
+        /* ---------- Course details table ---------- */
+        table.course {
+            width: 85%;
+            margin: 0 auto;
+            border-collapse: collapse;
+        }
+        table.course th,
+        table.course td {
+            border: 1px solid #777777;
+            background: #ffffff;
+            padding: 6px 10px;
+            font-size: 13.5px;
+            color: #000000;
+            height: 26px;
+        }
+        table.course th {
+            font-weight: 700;
             text-align: center;
         }
-        th {
-            background-color: #1e3a8a;
-            color: #ffffff;
-            font-weight: 600;
+        table.course td.no,
+        table.course td.code {
+            text-align: center;
         }
-        td.day {
-            background-color: #dbeafe;
-            color: #1e3a8a;
-            font-weight: 700;
-        }
-        td.lunch {
-            background-color: #fef3c7;
-            color: #92400e;
-            font-weight: 700;
-            letter-spacing: 2px;
-            writing-mode: vertical-rl;
-            text-orientation: upright;
-        }
-        td.free {
-            background-color: #f1f5f9;
-            color: #64748b;
-            font-style: italic;
-        }
-        td.fwad {
-            background-color: #dcfce7;
-            color: #166534;
-            font-weight: 600;
-        }
-        td.python {
-            background-color: #e0f2fe;
-            color: #075985;
-            font-weight: 600;
-        }
-        td.dld {
-            background-color: #fae8ff;
-            color: #86198f;
-            font-weight: 600;
-        }
-        td.maths {
-            background-color: #ffedd5;
-            color: #9a3412;
-            font-weight: 600;
-        }
-        td.soft {
-            background-color: #fce7f3;
-            color: #9d174d;
-            font-weight: 600;
-        }
-        h3 {
-            color: #1e3a8a;
-            margin: 12px 0 10px;
-            border-left: 4px solid #1e3a8a;
-            padding-left: 10px;
-        }
-        .subject-table td:nth-child(3) {
+        table.course td.name {
             text-align: left;
-            padding-left: 14px;
-        }
-        .footer {
-            text-align: center;
-            font-size: 13px;
-            color: #64748b;
-            margin-top: 8px;
         }
     </style>
 </head>
 <body>
     <div class="container">
         <div class="logo-wrap">
-            <img src="/static/logo.png" alt="Saveetha Engineering College Logo">
+            <img src="/static/logo.png" alt="Saveetha Autonomous Engineering College">
         </div>
-        <h2>SLOT TIME TABLE</h2>
-        <div class="student-info">Name: SATHISWARAN M &nbsp;|&nbsp; Register No.: 26008745 &nbsp;|&nbsp; Semester: I</div>
 
-        <table>
+        <h1>SLOT TIME TABLE - DEEPIKA S (22008367)</h1>
+
+        <table class="timetable">
             <tr>
-                <th>Day / Time</th>
-                <th>8:00 - 10:00</th>
-                <th>10:00 - 12:00</th>
-                <th>12:00 - 1:00</th>
-                <th>1:00 - 3:00</th>
-                <th>3:00 - 5:00</th>
+                <th>Day/Time</th>
+                <th>Monday</th>
+                <th>Tuesday</th>
+                <th>Wednesday</th>
+                <th>Thursday</th>
+                <th>Friday</th>
             </tr>
             <tr>
-                <td class="day">Monday</td>
-                <td class="fwad">FWAD</td>
-                <td class="python">PYTHON</td>
-                <td class="lunch" rowspan="6">LUNCH</td>
-                <td class="dld">DLD</td>
-                <td class="free">FREE SLOT</td>
+                <td class="time">8-10</td>
+                <td class="subject">FUNDAMENTALS OF C PROGRAMMING</td>
+                <td class="subject">COMMUCATIVE ENGLISH</td>
+                <td class="subject">PHYSICS FOR QUANTUM COMPUTATION</td>
+                <td class="subject">STATISTICS AND NUMERICAL METHODS</td>
+                <td class="subject">FUNDAMENTALS OF C PROGRAMMING</td>
             </tr>
             <tr>
-                <td class="day">Tuesday</td>
-                <td class="maths">MATHS</td>
-                <td class="fwad">FWAD</td>
-                <td class="python">PYTHON</td>
-                <td class="soft">SOFT SKILLS</td>
+                <td class="time">10-12</td>
+                <td class="subject">FREE SLOT</td>
+                <td class="subject">FUNDAMENTALS OF WEB APPLICATION DEVELOPMENT</td>
+                <td class="subject">PRINCIPLES OF CHEMISTRY IN ENGINEERING</td>
+                <td class="subject">FREE SLOT</td>
+                <td class="subject">STATISTICS AND NUMERICAL METHODS</td>
             </tr>
             <tr>
-                <td class="day">Wednesday</td>
-                <td class="dld">DLD</td>
-                <td class="maths">MATHS</td>
-                <td class="free">MENTOR MEET</td>
-                <td class="fwad">FWAD</td>
+                <td class="time">12-1</td>
+                <td class="lunch" colspan="5">LUNCH</td>
             </tr>
             <tr>
-                <td class="day">Thursday</td>
-                <td class="python">PYTHON</td>
-                <td class="dld">DLD</td>
-                <td class="fwad">FWAD</td>
-                <td class="maths">MATHS</td>
+                <td class="time">1-3</td>
+                <td class="subject">FREE SLOT</td>
+                <td class="subject">FREE SLOT</td>
+                <td class="subject">COMMUCATIVE ENGLISH</td>
+                <td class="subject">FUNDAMENTALS OF WEB APPLICATION</td>
+                <td class="subject">SOFT SKILLS</td>
             </tr>
             <tr>
-                <td class="day">Friday</td>
-                <td class="soft">SOFT SKILLS</td>
-                <td class="python">PYTHON</td>
-                <td class="maths">MATHS</td>
-                <td class="dld">DLD</td>
-            </tr>
-            <tr>
-                <td class="day">Saturday</td>
-                <td class="fwad">FWAD LAB</td>
-                <td class="free">FREE SLOT</td>
-                <td class="python">PYTHON LAB</td>
-                <td class="free">FREE SLOT</td>
+                <td class="time">3-5</td>
+                <td class="subject">STATISTICS AND NUMERICAL METHODS</td>
+                <td class="subject">FREE SLOT</td>
+                <td class="subject">FUNDAMENTALS OF WEB APPLICATION DEVELOPMENT</td>
+                <td class="subject">PHYSICS FOR QUANTUM COMPUTATION</td>
+                <td class="subject">PRINCIPLES OF CHEMISTRY IN ENGINEERING</td>
             </tr>
         </table>
 
-        <h3>Course Details</h3>
-        <table class="subject-table">
+        <table class="course">
             <tr>
-                <th>S.No.</th>
-                <th>Course Code</th>
-                <th>Course Name</th>
-                <th>Short Form</th>
+                <th style="width: 9%;">S. No.</th>
+                <th style="width: 24%;">Subject Code</th>
+                <th style="width: 67%;">Subject Name</th>
             </tr>
             <tr>
-                <td>1</td>
-                <td>19AI414</td>
-                <td>Fundamentals of Web Application Development</td>
-                <td>FWAD</td>
+                <td class="no">1.</td>
+                <td class="code">19AI414</td>
+                <td class="name">Fundamentals of Web Application Development (FWAD)</td>
             </tr>
             <tr>
-                <td>2</td>
-                <td>19AI301</td>
-                <td>Python Programming</td>
-                <td>PYTHON</td>
+                <td class="no">2.</td>
+                <td class="code">19AI304</td>
+                <td class="name">FUNDAMENTALS OF C PROGRAMMING(C PROGRAM)</td>
             </tr>
             <tr>
-                <td>3</td>
-                <td>19EE404</td>
-                <td>Digital Logic and Design</td>
-                <td>DLD</td>
+                <td class="no">3.</td>
+                <td class="code">19AI414</td>
+                <td class="name">FUNDAMENTALS OF WEB APPLICATION DEVELOPMENT (FWAD)</td>
             </tr>
             <tr>
-                <td>4</td>
-                <td>19MA201</td>
-                <td>Calculus and Matrix Algebra</td>
-                <td>MATHS</td>
+                <td class="no">4.</td>
+                <td class="code">19CH301</td>
+                <td class="name">PRINCIPLES OF CHEMISTRY IN ENGINEERING</td>
             </tr>
             <tr>
-                <td>5</td>
-                <td>19EY701</td>
-                <td>Soft Skills</td>
-                <td>SOFT SKILLS</td>
+                <td class="no">5.</td>
+                <td class="code">19PH302</td>
+                <td class="name">PHYSICS FOR QUANTUM COMPUTATION</td>
+            </tr>
+            <tr>
+                <td class="no">6.</td>
+                <td class="code">19MA304</td>
+                <td class="name">STATISTICS AND NUMERICAL METHODS</td>
+            </tr>
+            <tr>
+                <td class="no">7.</td>
+                <td class="code">19HS305</td>
+                <td class="name">COMMUCATIVE ENGLISH</td>
+            </tr>
+            <tr>
+                <td class="no">8.</td>
+                <td class="code">19GS701</td>
+                <td class="name">SOFT SKILLS</td>
             </tr>
         </table>
-
-        <div class="footer">&copy; 2026 SATHISWARAN M | Saveetha Engineering College</div>
     </div>
 </body>
 </html>
